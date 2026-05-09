@@ -10,6 +10,7 @@ class LibroMapper {
             isbn: entity.isbn,
             anoPublicacion: entity.anoPublicacion,
             editorial: entity.editorial,
+            portadaUrl: entity.portadaUrl,
             ejemplaresTotal: entity.ejemplaresTotal,
             ejemplaresDisponibles: entity.ejemplaresDisponibles,
             categoriaId: entity.categoriaId,
@@ -18,7 +19,7 @@ class LibroMapper {
         };
     }
     static toEntity(dto) {
-        return new Libro_entity_1.LibroEntity(dto.id, dto.titulo, dto.isbn, dto.anoPublicacion, dto.editorial, dto.ejemplaresTotal, dto.ejemplaresDisponibles, dto.categoriaId, dto.createdAt, dto.updatedAt);
+        return new Libro_entity_1.LibroEntity(dto.id, dto.titulo, dto.isbn, dto.anoPublicacion, dto.editorial, dto.portadaUrl ?? null, dto.ejemplaresTotal, dto.ejemplaresDisponibles, dto.categoriaId, dto.createdAt, dto.updatedAt);
     }
 }
 exports.LibroMapper = LibroMapper;

@@ -4,6 +4,7 @@ export interface LibroDTO {
     isbn: string;
     anoPublicacion: number;
     editorial: string;
+    portadaUrl?: string | null;
     ejemplaresTotal: number;
     ejemplaresDisponibles: number;
     categoriaId: number | null;
@@ -17,6 +18,7 @@ export interface CreateLibroDTO {
     isbn: string;
     anoPublicacion: number;
     editorial: string;
+    portadaUrl?: string | null;
     ejemplaresTotal?: number;
     categoriaId?: number;
     autoresIds?: number[];
@@ -27,6 +29,7 @@ export interface UpdateLibroDTO {
     isbn?: string;
     anoPublicacion?: number;
     editorial?: string;
+    portadaUrl?: string | null;
     ejemplaresTotal?: number;
     categoriaId?: number;
     autoresIds?: number[];

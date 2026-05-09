@@ -15,6 +15,9 @@ exports.createLibroValidator = [
     (0, express_validator_1.body)('editorial')
         .notEmpty().withMessage('La editorial es requerida')
         .isString().withMessage('La editorial debe ser texto'),
+    (0, express_validator_1.body)('portadaUrl')
+        .optional({ nullable: true })
+        .isURL().withMessage('La portada debe ser una URL valida'),
     (0, express_validator_1.body)('ejemplaresTotal')
         .optional()
         .isInt({ min: 1 }).withMessage('Ejemplares total debe ser mayor a 0'),
@@ -41,6 +44,9 @@ exports.updateLibroValidator = [
     (0, express_validator_1.body)('editorial')
         .optional()
         .isString().withMessage('La editorial debe ser texto'),
+    (0, express_validator_1.body)('portadaUrl')
+        .optional({ nullable: true })
+        .isURL().withMessage('La portada debe ser una URL valida'),
     (0, express_validator_1.body)('ejemplaresTotal')
         .optional()
         .isInt({ min: 1 }).withMessage('Ejemplares total debe ser mayor a 0'),

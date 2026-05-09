@@ -5,6 +5,7 @@ export class LibroEntity {
         public isbn: string,
         public anoPublicacion: number,
         public editorial: string,
+        public portadaUrl: string | null,
         public ejemplaresTotal: number,
         public ejemplaresDisponibles: number,
         public categoriaId: number | null,
@@ -19,6 +20,7 @@ export class LibroEntity {
             data.isbn!,
             data.anoPublicacion!,
             data.editorial!,
+            data.portadaUrl || null,
             data.ejemplaresTotal || 1,
             data.ejemplaresDisponibles || 1,
             data.categoriaId || null

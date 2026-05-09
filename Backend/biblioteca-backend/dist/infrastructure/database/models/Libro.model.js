@@ -26,6 +26,10 @@ LibroModel.init({
     editorial: {
         type: sequelize_1.DataTypes.STRING(100)
     },
+    portada_url: {
+        type: sequelize_1.DataTypes.STRING(500),
+        allowNull: true
+    },
     ejemplares_total: {
         type: sequelize_1.DataTypes.INTEGER,
         defaultValue: 1

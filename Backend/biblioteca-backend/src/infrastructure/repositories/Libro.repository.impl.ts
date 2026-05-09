@@ -10,6 +10,7 @@ export class LibroRepositoryImpl implements ILibroRepository {
             isbn: libro.isbn,
             ano_publicacion: libro.anoPublicacion,
             editorial: libro.editorial,
+            portada_url: libro.portadaUrl,
             ejemplares_total: libro.ejemplaresTotal,
             ejemplares_disponibles: libro.ejemplaresDisponibles,
             categoria_id: libro.categoriaId
@@ -30,6 +31,7 @@ export class LibroRepositoryImpl implements ILibroRepository {
         });
         return libros.map(l => new LibroEntity(
             l.id, l.titulo, l.isbn, l.ano_publicacion, l.editorial,
+            l.portada_url,
             l.ejemplares_total, l.ejemplares_disponibles, l.categoria_id,
             l.created_at, l.updated_at
         ));
@@ -44,6 +46,7 @@ export class LibroRepositoryImpl implements ILibroRepository {
         if (!libro) return null;
         return new LibroEntity(
             libro.id, libro.titulo, libro.isbn, libro.ano_publicacion, libro.editorial,
+            libro.portada_url,
             libro.ejemplares_total, libro.ejemplares_disponibles, libro.categoria_id,
             libro.created_at, libro.updated_at
         );
@@ -58,6 +61,7 @@ export class LibroRepositoryImpl implements ILibroRepository {
             isbn: data.isbn,
             ano_publicacion: data.anoPublicacion,
             editorial: data.editorial,
+            portada_url: data.portadaUrl,
             ejemplares_total: data.ejemplaresTotal,
             ejemplares_disponibles: data.ejemplaresDisponibles,
             categoria_id: data.categoriaId
@@ -87,6 +91,7 @@ export class LibroRepositoryImpl implements ILibroRepository {
         });
         return libros.map(l => new LibroEntity(
             l.id, l.titulo, l.isbn, l.ano_publicacion, l.editorial,
+            l.portada_url,
             l.ejemplares_total, l.ejemplares_disponibles, l.categoria_id,
             l.created_at, l.updated_at
         ));

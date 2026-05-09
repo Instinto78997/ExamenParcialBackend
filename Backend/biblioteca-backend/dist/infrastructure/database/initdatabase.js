@@ -14,6 +14,18 @@ const categoriasBase = [
     {
         nombre: 'Ingenieria de Software',
         descripcion: 'Libros sobre analisis, arquitectura y buenas practicas.'
+    },
+    {
+        nombre: 'Inteligencia Artificial',
+        descripcion: 'Aprendizaje automatico, ciencia de datos y sistemas inteligentes.'
+    },
+    {
+        nombre: 'Redes y Sistemas',
+        descripcion: 'Arquitectura, redes, sistemas operativos y computacion distribuida.'
+    },
+    {
+        nombre: 'Experiencia de Usuario',
+        descripcion: 'Diseno de productos digitales, investigacion y usabilidad.'
     }
 ];
 const autoresBase = [
@@ -27,7 +39,20 @@ const autoresBase = [
     { nombre: 'Bjarne', apellido: 'Stroustrup', nacionalidad: 'Dinamarca' },
     { nombre: 'Andrew', apellido: 'Hunt', nacionalidad: 'Estados Unidos' },
     { nombre: 'David', apellido: 'Thomas', nacionalidad: 'Estados Unidos' },
-    { nombre: 'Harold', apellido: 'Abelson', nacionalidad: 'Estados Unidos' }
+    { nombre: 'Harold', apellido: 'Abelson', nacionalidad: 'Estados Unidos' },
+    { nombre: 'Eric', apellido: 'Evans', nacionalidad: 'Estados Unidos' },
+    { nombre: 'Sam', apellido: 'Newman', nacionalidad: 'Reino Unido' },
+    { nombre: 'Gene', apellido: 'Kim', nacionalidad: 'Estados Unidos' },
+    { nombre: 'Jez', apellido: 'Humble', nacionalidad: 'Reino Unido' },
+    { nombre: 'Nicole', apellido: 'Forsgren', nacionalidad: 'Estados Unidos' },
+    { nombre: 'Martin', apellido: 'Kleppmann', nacionalidad: 'Reino Unido' },
+    { nombre: 'Aurelien', apellido: 'Geron', nacionalidad: 'Francia' },
+    { nombre: 'Ian', apellido: 'Goodfellow', nacionalidad: 'Estados Unidos' },
+    { nombre: 'Joel', apellido: 'Grus', nacionalidad: 'Estados Unidos' },
+    { nombre: 'Don', apellido: 'Norman', nacionalidad: 'Estados Unidos' },
+    { nombre: 'Steve', apellido: 'Krug', nacionalidad: 'Estados Unidos' },
+    { nombre: 'Robert', apellido: 'Sedgewick', nacionalidad: 'Estados Unidos' },
+    { nombre: 'Kevin', apellido: 'Wayne', nacionalidad: 'Estados Unidos' }
 ];
 const usuariosBase = [
     {
@@ -49,6 +74,7 @@ const librosBase = [
         isbn: '9780132350884',
         ano_publicacion: 2008,
         editorial: 'Prentice Hall',
+        portada_url: 'https://covers.openlibrary.org/b/isbn/9780132350884-L.jpg?default=false',
         ejemplares_total: 3,
         ejemplares_disponibles: 3,
         categoria: 'Programacion',
@@ -60,6 +86,7 @@ const librosBase = [
         isbn: '9780201485677',
         ano_publicacion: 1999,
         editorial: 'Addison-Wesley',
+        portada_url: 'https://covers.openlibrary.org/b/isbn/9780201485677-L.jpg?default=false',
         ejemplares_total: 2,
         ejemplares_disponibles: 2,
         categoria: 'Ingenieria de Software',
@@ -71,6 +98,7 @@ const librosBase = [
         isbn: '9780262033848',
         ano_publicacion: 2009,
         editorial: 'MIT Press',
+        portada_url: 'https://covers.openlibrary.org/b/isbn/9780262033848-L.jpg?default=false',
         ejemplares_total: 4,
         ejemplares_disponibles: 4,
         categoria: 'Ingenieria de Software',
@@ -82,6 +110,7 @@ const librosBase = [
         isbn: '9780201633610',
         ano_publicacion: 1994,
         editorial: 'Addison-Wesley',
+        portada_url: 'https://covers.openlibrary.org/b/isbn/9780201633610-L.jpg?default=false',
         ejemplares_total: 2,
         ejemplares_disponibles: 2,
         categoria: 'Ingenieria de Software',
@@ -93,6 +122,7 @@ const librosBase = [
         isbn: '9780201616224',
         ano_publicacion: 1999,
         editorial: 'Addison-Wesley',
+        portada_url: 'https://covers.openlibrary.org/b/isbn/9780201616224-L.jpg?default=false',
         ejemplares_total: 3,
         ejemplares_disponibles: 3,
         categoria: 'Programacion',
@@ -107,6 +137,7 @@ const librosBase = [
         isbn: '9780735619678',
         ano_publicacion: 2004,
         editorial: 'Microsoft Press',
+        portada_url: 'https://covers.openlibrary.org/b/isbn/9780735619678-L.jpg?default=false',
         ejemplares_total: 1,
         ejemplares_disponibles: 0,
         categoria: 'Programacion',
@@ -118,6 +149,7 @@ const librosBase = [
         isbn: '9780073523323',
         ano_publicacion: 2010,
         editorial: 'McGraw-Hill',
+        portada_url: 'https://covers.openlibrary.org/b/isbn/9780073523323-L.jpg?default=false',
         ejemplares_total: 1,
         ejemplares_disponibles: 0,
         categoria: 'Bases de Datos',
@@ -129,6 +161,7 @@ const librosBase = [
         isbn: '9780132916523',
         ano_publicacion: 2012,
         editorial: 'Pearson',
+        portada_url: 'https://covers.openlibrary.org/b/isbn/9780132916523-L.jpg?default=false',
         ejemplares_total: 1,
         ejemplares_disponibles: 0,
         categoria: 'Programacion',
@@ -140,6 +173,7 @@ const librosBase = [
         isbn: '9780201657883',
         ano_publicacion: 1999,
         editorial: 'Addison-Wesley',
+        portada_url: 'https://covers.openlibrary.org/b/isbn/9780201657883-L.jpg?default=false',
         ejemplares_total: 1,
         ejemplares_disponibles: 0,
         categoria: 'Programacion',
@@ -151,6 +185,7 @@ const librosBase = [
         isbn: '9780321563842',
         ano_publicacion: 2013,
         editorial: 'Addison-Wesley',
+        portada_url: 'https://covers.openlibrary.org/b/isbn/9780321563842-L.jpg?default=false',
         ejemplares_total: 1,
         ejemplares_disponibles: 0,
         categoria: 'Programacion',
@@ -162,16 +197,168 @@ const librosBase = [
         isbn: '9780262510875',
         ano_publicacion: 1996,
         editorial: 'MIT Press',
+        portada_url: 'https://covers.openlibrary.org/b/isbn/9780262510875-L.jpg?default=false',
         ejemplares_total: 2,
         ejemplares_disponibles: 2,
         categoria: 'Programacion',
         fecha_devolucion_esperada: null,
         autores: [{ nombre: 'Harold', apellido: 'Abelson' }]
+    },
+    {
+        titulo: 'Domain-Driven Design',
+        isbn: '9780321125217',
+        ano_publicacion: 2003,
+        editorial: 'Addison-Wesley',
+        portada_url: 'https://covers.openlibrary.org/b/isbn/9780321125217-L.jpg?default=false',
+        ejemplares_total: 3,
+        ejemplares_disponibles: 3,
+        categoria: 'Ingenieria de Software',
+        fecha_devolucion_esperada: null,
+        autores: [{ nombre: 'Eric', apellido: 'Evans' }]
+    },
+    {
+        titulo: 'Building Microservices',
+        isbn: '9781491950357',
+        ano_publicacion: 2021,
+        editorial: "O'Reilly Media",
+        portada_url: 'https://covers.openlibrary.org/b/isbn/9781491950357-L.jpg?default=false',
+        ejemplares_total: 4,
+        ejemplares_disponibles: 4,
+        categoria: 'Ingenieria de Software',
+        fecha_devolucion_esperada: null,
+        autores: [{ nombre: 'Sam', apellido: 'Newman' }]
+    },
+    {
+        titulo: 'The Phoenix Project',
+        isbn: '9780988262591',
+        ano_publicacion: 2013,
+        editorial: 'IT Revolution Press',
+        portada_url: 'https://covers.openlibrary.org/b/isbn/9780988262591-L.jpg?default=false',
+        ejemplares_total: 2,
+        ejemplares_disponibles: 2,
+        categoria: 'Ingenieria de Software',
+        fecha_devolucion_esperada: null,
+        autores: [{ nombre: 'Gene', apellido: 'Kim' }]
+    },
+    {
+        titulo: 'Accelerate',
+        isbn: '9781942788331',
+        ano_publicacion: 2018,
+        editorial: 'IT Revolution Press',
+        portada_url: 'https://covers.openlibrary.org/b/isbn/9781942788331-L.jpg?default=false',
+        ejemplares_total: 3,
+        ejemplares_disponibles: 3,
+        categoria: 'Ingenieria de Software',
+        fecha_devolucion_esperada: null,
+        autores: [
+            { nombre: 'Nicole', apellido: 'Forsgren' },
+            { nombre: 'Jez', apellido: 'Humble' }
+        ]
+    },
+    {
+        titulo: 'Designing Data-Intensive Applications',
+        isbn: '9781449373320',
+        ano_publicacion: 2017,
+        editorial: "O'Reilly Media",
+        portada_url: 'https://covers.openlibrary.org/b/isbn/9781449373320-L.jpg?default=false',
+        ejemplares_total: 4,
+        ejemplares_disponibles: 4,
+        categoria: 'Bases de Datos',
+        fecha_devolucion_esperada: null,
+        autores: [{ nombre: 'Martin', apellido: 'Kleppmann' }]
+    },
+    {
+        titulo: 'Hands-On Machine Learning',
+        isbn: '9781098125974',
+        ano_publicacion: 2022,
+        editorial: "O'Reilly Media",
+        portada_url: 'https://covers.openlibrary.org/b/isbn/9781098125974-L.jpg?default=false',
+        ejemplares_total: 3,
+        ejemplares_disponibles: 3,
+        categoria: 'Inteligencia Artificial',
+        fecha_devolucion_esperada: null,
+        autores: [{ nombre: 'Aurelien', apellido: 'Geron' }]
+    },
+    {
+        titulo: 'Deep Learning',
+        isbn: '9780262035613',
+        ano_publicacion: 2016,
+        editorial: 'MIT Press',
+        portada_url: 'https://covers.openlibrary.org/b/isbn/9780262035613-L.jpg?default=false',
+        ejemplares_total: 2,
+        ejemplares_disponibles: 2,
+        categoria: 'Inteligencia Artificial',
+        fecha_devolucion_esperada: null,
+        autores: [{ nombre: 'Ian', apellido: 'Goodfellow' }]
+    },
+    {
+        titulo: 'Data Science from Scratch',
+        isbn: '9781492041139',
+        ano_publicacion: 2019,
+        editorial: "O'Reilly Media",
+        portada_url: 'https://covers.openlibrary.org/b/isbn/9781492041139-L.jpg?default=false',
+        ejemplares_total: 3,
+        ejemplares_disponibles: 3,
+        categoria: 'Inteligencia Artificial',
+        fecha_devolucion_esperada: null,
+        autores: [{ nombre: 'Joel', apellido: 'Grus' }]
+    },
+    {
+        titulo: 'Computer Networks',
+        isbn: '9780132126953',
+        ano_publicacion: 2010,
+        editorial: 'Pearson',
+        portada_url: 'https://covers.openlibrary.org/b/isbn/9780132126953-L.jpg?default=false',
+        ejemplares_total: 2,
+        ejemplares_disponibles: 2,
+        categoria: 'Redes y Sistemas',
+        fecha_devolucion_esperada: null,
+        autores: [{ nombre: 'Andrew', apellido: 'Tanenbaum' }]
+    },
+    {
+        titulo: 'Algorithms',
+        isbn: '9780321573513',
+        ano_publicacion: 2011,
+        editorial: 'Addison-Wesley',
+        portada_url: 'https://covers.openlibrary.org/b/isbn/9780321573513-L.jpg?default=false',
+        ejemplares_total: 4,
+        ejemplares_disponibles: 4,
+        categoria: 'Programacion',
+        fecha_devolucion_esperada: null,
+        autores: [
+            { nombre: 'Robert', apellido: 'Sedgewick' },
+            { nombre: 'Kevin', apellido: 'Wayne' }
+        ]
+    },
+    {
+        titulo: 'The Design of Everyday Things',
+        isbn: '9780465050659',
+        ano_publicacion: 2013,
+        editorial: 'Basic Books',
+        portada_url: 'https://covers.openlibrary.org/b/isbn/9780465050659-L.jpg?default=false',
+        ejemplares_total: 2,
+        ejemplares_disponibles: 2,
+        categoria: 'Experiencia de Usuario',
+        fecha_devolucion_esperada: null,
+        autores: [{ nombre: 'Don', apellido: 'Norman' }]
+    },
+    {
+        titulo: "Don't Make Me Think",
+        isbn: '9780321965516',
+        ano_publicacion: 2014,
+        editorial: 'New Riders',
+        portada_url: 'https://covers.openlibrary.org/b/isbn/9780321965516-L.jpg?default=false',
+        ejemplares_total: 2,
+        ejemplares_disponibles: 2,
+        categoria: 'Experiencia de Usuario',
+        fecha_devolucion_esperada: null,
+        autores: [{ nombre: 'Steve', apellido: 'Krug' }]
     }
 ];
 async function initdatabase() {
     await models_1.sequelize.authenticate();
     await models_1.sequelize.sync();
+    await models_1.sequelize.query('ALTER TABLE libros ADD COLUMN IF NOT EXISTS portada_url VARCHAR(500);');
     await seedBaseData();
 }
 async function seedBaseData() {
@@ -221,6 +408,7 @@ async function seedBaseData() {
                 isbn: libro.isbn,
                 ano_publicacion: libro.ano_publicacion,
                 editorial: libro.editorial,
+                portada_url: libro.portada_url,
                 ejemplares_total: libro.ejemplares_total,
                 ejemplares_disponibles: libro.ejemplares_disponibles,
                 categoria_id: categoria.id
@@ -230,6 +418,7 @@ async function seedBaseData() {
             titulo: libro.titulo,
             ano_publicacion: libro.ano_publicacion,
             editorial: libro.editorial,
+            portada_url: libro.portada_url,
             ejemplares_total: libro.ejemplares_total,
             ejemplares_disponibles: libro.ejemplares_disponibles,
             categoria_id: categoria.id

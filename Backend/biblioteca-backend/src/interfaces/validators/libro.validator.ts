@@ -13,6 +13,9 @@ export const createLibroValidator = [
     body('editorial')
         .notEmpty().withMessage('La editorial es requerida')
         .isString().withMessage('La editorial debe ser texto'),
+    body('portadaUrl')
+        .optional({ nullable: true })
+        .isURL().withMessage('La portada debe ser una URL valida'),
     body('ejemplaresTotal')
         .optional()
         .isInt({ min: 1 }).withMessage('Ejemplares total debe ser mayor a 0'),
@@ -40,6 +43,9 @@ export const updateLibroValidator = [
     body('editorial')
         .optional()
         .isString().withMessage('La editorial debe ser texto'),
+    body('portadaUrl')
+        .optional({ nullable: true })
+        .isURL().withMessage('La portada debe ser una URL valida'),
     body('ejemplaresTotal')
         .optional()
         .isInt({ min: 1 }).withMessage('Ejemplares total debe ser mayor a 0'),

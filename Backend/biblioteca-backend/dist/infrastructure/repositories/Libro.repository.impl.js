@@ -11,6 +11,7 @@ class LibroRepositoryImpl {
             isbn: libro.isbn,
             ano_publicacion: libro.anoPublicacion,
             editorial: libro.editorial,
+            portada_url: libro.portadaUrl,
             ejemplares_total: libro.ejemplaresTotal,
             ejemplares_disponibles: libro.ejemplaresDisponibles,
             categoria_id: libro.categoriaId
@@ -26,7 +27,7 @@ class LibroRepositoryImpl {
                 { model: models_1.AutorModel, as: 'autores', through: { attributes: [] } }
             ]
         });
-        return libros.map(l => new Libro_entity_1.LibroEntity(l.id, l.titulo, l.isbn, l.ano_publicacion, l.editorial, l.ejemplares_total, l.ejemplares_disponibles, l.categoria_id, l.created_at, l.updated_at));
+        return libros.map(l => new Libro_entity_1.LibroEntity(l.id, l.titulo, l.isbn, l.ano_publicacion, l.editorial, l.portada_url, l.ejemplares_total, l.ejemplares_disponibles, l.categoria_id, l.created_at, l.updated_at));
     }
     async findById(id) {
         const libro = await models_1.LibroModel.findByPk(id, {
@@ -36,7 +37,7 @@ class LibroRepositoryImpl {
         });
         if (!libro)
             return null;
-        return new Libro_entity_1.LibroEntity(libro.id, libro.titulo, libro.isbn, libro.ano_publicacion, libro.editorial, libro.ejemplares_total, libro.ejemplares_disponibles, libro.categoria_id, libro.created_at, libro.updated_at);
+        return new Libro_entity_1.LibroEntity(libro.id, libro.titulo, libro.isbn, libro.ano_publicacion, libro.editorial, libro.portada_url, libro.ejemplares_total, libro.ejemplares_disponibles, libro.categoria_id, libro.created_at, libro.updated_at);
     }
     async update(id, data, autoresIds) {
         const libro = await models_1.LibroModel.findByPk(id);
@@ -47,6 +48,7 @@ class LibroRepositoryImpl {
             isbn: data.isbn,
             ano_publicacion: data.anoPublicacion,
             editorial: data.editorial,
+            portada_url: data.portadaUrl,
             ejemplares_total: data.ejemplaresTotal,
             ejemplares_disponibles: data.ejemplaresDisponibles,
             categoria_id: data.categoriaId
@@ -71,7 +73,7 @@ class LibroRepositoryImpl {
                 { model: models_1.AutorModel, as: 'autores', through: { attributes: [] } }
             ]
         });
-        return libros.map(l => new Libro_entity_1.LibroEntity(l.id, l.titulo, l.isbn, l.ano_publicacion, l.editorial, l.ejemplares_total, l.ejemplares_disponibles, l.categoria_id, l.created_at, l.updated_at));
+        return libros.map(l => new Libro_entity_1.LibroEntity(l.id, l.titulo, l.isbn, l.ano_publicacion, l.editorial, l.portada_url, l.ejemplares_total, l.ejemplares_disponibles, l.categoria_id, l.created_at, l.updated_at));
     }
     async updateDisponibilidad(id, cantidad) {
         const libro = await models_1.LibroModel.findByPk(id);

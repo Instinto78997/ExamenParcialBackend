@@ -6,6 +6,7 @@ interface LibroAttributes {
     isbn: string;
     ano_publicacion: number;
     editorial: string;
+    portada_url: string | null;
     ejemplares_total: number;
     ejemplares_disponibles: number;
     categoria_id: number | null;
@@ -21,6 +22,7 @@ export class LibroModel extends Model<LibroAttributes, LibroCreationAttributes> 
     public isbn!: string;
     public ano_publicacion!: number;
     public editorial!: string;
+    public portada_url!: string | null;
     public ejemplares_total!: number;
     public ejemplares_disponibles!: number;
     public categoria_id!: number | null;
@@ -47,6 +49,10 @@ LibroModel.init({
     },
     editorial: {
         type: DataTypes.STRING(100)
+    },
+    portada_url: {
+        type: DataTypes.STRING(500),
+        allowNull: true
     },
     ejemplares_total: {
         type: DataTypes.INTEGER,

@@ -12,6 +12,7 @@ class LibroService {
             isbn: data.isbn,
             anoPublicacion: data.anoPublicacion,
             editorial: data.editorial,
+            portadaUrl: data.portadaUrl,
             ejemplaresTotal: data.ejemplaresTotal || 1,
             categoriaId: data.categoriaId
         });
@@ -34,6 +35,7 @@ class LibroService {
             isbn: data.isbn,
             anoPublicacion: data.anoPublicacion,
             editorial: data.editorial,
+            portadaUrl: data.portadaUrl,
             ejemplaresTotal: data.ejemplaresTotal,
             categoriaId: data.categoriaId
         }, data.autoresIds);
@@ -53,6 +55,7 @@ class LibroService {
             isbn: entity.isbn,
             anoPublicacion: entity.anoPublicacion,
             editorial: entity.editorial,
+            portadaUrl: entity.portadaUrl,
             ejemplaresTotal: entity.ejemplaresTotal,
             ejemplaresDisponibles: entity.ejemplaresDisponibles,
             categoriaId: entity.categoriaId,
